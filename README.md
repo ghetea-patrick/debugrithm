@@ -6,6 +6,23 @@ Debugrithm is a lightweight Python utility for explicit assertions, execution tr
 
 If your current debugging strategy is `print(f"HERE {x}")` followed by `exit()`, this gives that workflow a little structure. The detective work is still yours; at least the evidence gets a timestamp.
 
+> [!IMPORTANT]
+> **Now on PyPI!** You no longer need to clone the repository, sacrifice a weekend, and manually summon the source code. Just install it:
+>
+> ```bash
+> pip install yapping-debugrithm
+> ```
+>
+> Then import it in Python using the module name, minus the `yapping-` prefix:
+>
+> ```python
+> import debugrithm
+> ```
+>
+> Remember: `yapping-debugrithm` is the package name; `debugrithm` is the import name. Two names, one project. Don't overthink it. Python already does enough of that.
+>
+> Happy debugging!
+
 [What it does](#what-it-does) · [Get started](#get-started) · [A quick example](#a-quick-example) · [How it fits together](#how-it-fits-together) · [Reference](#reference) · [Examples](#examples) · [Good to know](#good-to-know) · [Design notes](#design-notes)
 
 ## What it does
