@@ -10,16 +10,16 @@ If your current debugging strategy is `print(f"HERE {x}")` followed by `exit()`,
 > **Now on PyPI!** You no longer need to clone the repository, sacrifice a weekend, and manually summon the source code. Just install it:
 >
 > ```bash
-> pip install yapping-debugrithm
+> pip install wowland-debugrithm
 > ```
 >
-> Then import it in Python using the module name, minus the `yapping-` prefix:
+> Then import it in Python using the module name, minus the `wowland-` prefix:
 >
 > ```python
 > import debugrithm
 > ```
 >
-> Remember: `yapping-debugrithm` is the package name; `debugrithm` is the import name. Two names, one project. Don't overthink it. Python already does enough of that.
+> Remember: `wowland-debugrithm` is the package name; `debugrithm` is the import name. Two names, one project. Don't overthink it. Python already does enough of that.
 >
 > Happy debugging!
 
